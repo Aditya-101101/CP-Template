@@ -1,0 +1,6 @@
+{
+  "name": "C++ Competitive Programming Handbook",
+  "description": "A beginner-friendly handbook and template collection for C++ competitive programming, featuring highly simplified procedural implementations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
